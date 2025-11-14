@@ -1,0 +1,102 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.0.2">
+  <diagram name="Página-1" id="-Or1oPzEXaGnTwgZMtUO">
+    <mxGraphModel dx="1678" dy="935" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SQqg_8cPBmGc9mkJZoQY-6" target="SQqg_8cPBmGc9mkJZoQY-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-6" value="Mostrar mensaje &quot;Ingrese la edad del cliente&quot;" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;" vertex="1" parent="1">
+          <mxGeometry x="300" y="200" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SQqg_8cPBmGc9mkJZoQY-7" target="SQqg_8cPBmGc9mkJZoQY-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-7" value="Inicio" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="300" y="60" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-8" value="FIN" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_2;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="300" y="830" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="SQqg_8cPBmGc9mkJZoQY-9" target="SQqg_8cPBmGc9mkJZoQY-18">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="540" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-9" value="asignarle a la variable permitido el valor verdadero" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="490" y="300" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SQqg_8cPBmGc9mkJZoQY-10" target="SQqg_8cPBmGc9mkJZoQY-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SQqg_8cPBmGc9mkJZoQY-10" target="SQqg_8cPBmGc9mkJZoQY-15">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-10" value="Si edad &amp;gt;= 18&amp;nbsp;" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="300" y="300" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-11" value="Si" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="414" y="320" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SQqg_8cPBmGc9mkJZoQY-15" target="SQqg_8cPBmGc9mkJZoQY-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-15" value="asignarle a la variable permitido el valor falso" style="rounded=1;whiteSpace=wrap;html=1;absoluteArcSize=1;arcSize=14;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="300" y="440" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-17" value="No" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="340" y="400" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SQqg_8cPBmGc9mkJZoQY-18" target="SQqg_8cPBmGc9mkJZoQY-19">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SQqg_8cPBmGc9mkJZoQY-18" target="SQqg_8cPBmGc9mkJZoQY-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-18" value="¿Esta permitido el ingreso segun la edad?" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="300" y="585" width="100" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-19" value="Mostrar mensaje &quot;El cliente es apto para acceder a la discoteca&quot;" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;" vertex="1" parent="1">
+          <mxGeometry x="490" y="605" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-33" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SQqg_8cPBmGc9mkJZoQY-21" target="SQqg_8cPBmGc9mkJZoQY-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-21" value="Mostrar mensaje &quot;El cliente no es apto para acceder a la discoteca&quot;" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;" vertex="1" parent="1">
+          <mxGeometry x="300" y="720" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-24" value="Si" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="414" y="605" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-25" value="No" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="340" y="680" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-31" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="SQqg_8cPBmGc9mkJZoQY-9">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="540" y="560" as="sourcePoint" />
+            <mxPoint x="570" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-32" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="350" y="560" as="sourcePoint" />
+            <mxPoint x="540" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-34" value="" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" target="SQqg_8cPBmGc9mkJZoQY-19">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="540" y="800" as="sourcePoint" />
+            <mxPoint x="540" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SQqg_8cPBmGc9mkJZoQY-35" value="" style="endArrow=none;html=1;rounded=0;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="350" y="800" as="sourcePoint" />
+            <mxPoint x="540" y="800" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
